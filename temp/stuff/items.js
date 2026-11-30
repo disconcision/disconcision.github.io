@@ -10,7 +10,7 @@ const SITE = {
   currency: "USD",
   pickup: "Pickup in Ann Arbor, MI",
   contact: null,         // e.g. { label: "Text me", href: "sms:+15555555555" }
-  updated: "2026-11-24",
+  updated: "2026-11-29",
   url: "https://andrewblinn.com/temp/stuff/",             // the page's address once uploaded, e.g. "https://andrewblinn.com/tmp/sale/"; copied listings then link to it
   listingFooter: "Pickup only, in Ann Arbor. Non-smoking home.",
   footer: "Ask me about anything here. Happy to send more photos.",
@@ -63,7 +63,7 @@ const ITEMS = [
     links: [],
     fb: { title: "Vizio E-Series 43\" LED TV with Original Box", category: "Electronics & computers", condition: "Used - Good", brand: "Vizio" },
     flags: [
-      "Model and resolution: the box and its app logos match the 2015 E43-C2, which is 1080p, not 720p. The model number is on the label on the back; tell me what it says and I'll put the resolution in.",
+      "Resolution: you think it's 720p, but the 43\" E-Series models I found were 1080p or 4K. The listing just says HD. The label on the back has the model number, which would settle it.",
       "Are the remote and the stand (feet) included?",
     ],
     research: {
@@ -133,7 +133,7 @@ const ITEMS = [
       { label: "Lenovo spec sheet (PSREF)", url: "https://psref.lenovo.com/syspool/Sys/PDF/ThinkPad/ThinkPad_P1/ThinkPad_P1_Spec.PDF" },
       { label: "Review + photos (Notebookcheck)", url: "https://www.notebookcheck.net/Lenovo-ThinkPad-P1-Xeon-E-2176M-Quadro-P2000-Max-Q-Workstation-Review.337120.0.html" },
     ],
-    fb: { title: "Lenovo ThinkPad P1 Gen 1 – i7-8850H, Quadro P2000, 16GB, 512GB SSD, 15.6\" 4K", category: "Electronics & computers", condition: "Used - Like New", brand: "Lenovo" },
+    fb: { title: "Lenovo ThinkPad P1 Gen 1 – i7-8850H, Quadro P2000, 16GB, 512GB SSD, 15.6\" 4K", category: "Electronics & computers", condition: "Used - Good", brand: "Lenovo" },
     flags: [],
     research: {
       notes: "$1,949+ new in 2018; with the i7-8850H, P2000 and 4K screen this is near the top configuration (about $2,750 with 4K touch). The comps I found were Canadian; converted, a Gen 1 Xeon/4K/P2000 with no RAM or SSD asked about $290, a Gen 2 i7/16GB/1TB about $380, and a refurbished Xeon/4K/32GB with warranty about $680. $400 is fair for this configuration with a fresh install; check the eBay sold listings before you post.",
@@ -197,17 +197,17 @@ const ITEMS = [
     price: 350, retail: null,
     photos: ["IMG_6313", "IMG_6312", "IMG_6315", "IMG_6314", "IMG_6322"],
     blurb: "Vintage double-pedestal executive desk in a walnut-tone wood, with recessed black pulls and short square legs. It is big: the monitor in the photos is a 40-inch ultrawide, so the desk is larger than it looks. Very heavy and very solid. Pickup is from a second-floor room, and you will take it apart yourself: pull the drawers, unscrew the supports between them, then the screws holding the pedestals and legs to the top. Allow about an hour the first time, and bring a Phillips screwdriver (a drill/driver is faster) and a strong helper. It is priced with that in mind.",
-    specs: ["About 70\" wide × 34\" deep (estimated from the photos), standard desk height", "Five drawers: two on the left (the lower one a deep file drawer), three on the right", "The pedestals and legs unscrew from the top for moving", "Made in Canada (the maker's label is partly torn: \"…trite Furniture\")"],
+    specs: ["About 72\" wide × 36\" deep × 29\" tall (measured from the photos)", "Five drawers: two on the left (the lower one a deep file drawer), three on the right", "The pedestals and legs unscrew from the top for moving", "Made in Canada (the maker's label is partly torn: \"…trite Furniture\")"],
     included: [],
     condition: "Structurally very solid. Cosmetic wear: scuffs and scratches on the top, and worn edges on some drawer fronts and the bottom corners of the pedestals. It would look great refinished.",
     links: [],
-    fb: { title: "Large Mid-Century Modern Executive Desk – Double Pedestal, 5 Drawers (~70\" wide)", category: "Furniture", condition: "Used - Fair" },
+    fb: { title: "Large Mid-Century Modern Executive Desk – Double Pedestal, 5 Drawers (~72\" wide)", category: "Furniture", condition: "Used - Fair" },
     flags: [
-      "If anyone can measure it (width, depth, height), I'll replace the estimate.",
+      "Size: the four photos together give 71.6 × 35.8 × 28.9 inches, i.e. a standard 72 × 36 × 29. A tape measure would make it certain.",
       "Leave a Phillips screwdriver (a #2, a few dollars) in a drawer, so a buyer who forgets one isn't stuck.",
     ],
     research: {
-      notes: "Size: estimated from the U4021QW (946.6 mm wide) using the camera's field of view: about 69\" ± 3\" wide and about 34\" deep, close to a standard 66×33 or 72×36 executive desk. Price: dealer listings for restored, named-maker walnut executive desks run $1,200 and up (a Jens Risom 72\" at $2,950), which doesn't apply to an unmarked desk that needs refinishing and has to be taken apart by the buyer. Unbranded vintage executive desks usually sell locally for a few hundred dollars. $350 is my suggestion, priced for the buyer doing the disassembly; $250 is a reasonable floor. Maker: the drawer label reads \"…trite Furniture · Made in Canada by … Mfg\". I couldn't find a Canadian maker with that name, so it was most likely a commercial office-furniture firm rather than a designer label, which fits pricing it as an unbranded vintage desk.",
+      notes: "Size: solved from all four photos, using only the 40\" Dell's known 37.3\" width for scale: 71.6 × 35.8 × 28.9 inches, a standard 72 × 36 × 29 executive desk. Price: dealer listings for restored, named-maker walnut executive desks run $1,200 and up (a Jens Risom 72\" at $2,950), which doesn't apply to an unmarked desk that needs refinishing and has to be taken apart by the buyer. Unbranded vintage executive desks usually sell locally for a few hundred dollars. $350 is my suggestion, priced for the buyer doing the disassembly; $250 is a reasonable floor. Maker: the drawer label reads \"…trite Furniture · Made in Canada by … Mfg\". I couldn't find a Canadian maker with that name, so it was most likely a commercial office-furniture firm rather than a designer label, which fits pricing it as an unbranded vintage desk.",
       comps: [
         { label: "eBay sold listings", url: "https://www.ebay.com/sch/i.html?_nkw=mid+century+double+pedestal+executive+desk&LH_Sold=1&LH_Complete=1" },
       ],
@@ -219,7 +219,7 @@ const ITEMS = [
     price: 30, retail: null,
     photos: ["IMG_20200315_233942", "IMG_20190820_222454", "IMG_20200316_105520"],
     blurb: "Laminate desk in a warm wood tone with black metal legs and three drawers. The black strip along the back is two hinged lids over a compartment for power strips and cables, so the desktop stays clear. It's taken apart and easy to move.",
-    specs: ["About 44\" wide (estimated from the photos)", "Three drawers; hinged cable compartment along the back", "Black metal legs with a cross brace"],
+    specs: ["About 46\" wide × 22\" deep (estimated from the photos)", "Three drawers; hinged cable compartment along the back", "Black metal legs with a cross brace"],
     included: ["All the parts and bolts (disassembled)"],
     condition: "The surface is in good condition. One known issue: on one leg, one of its two bolt mounts in the desk is broken, so that leg holds with a single bolt. Once assembled it's been completely stable in daily use, but you'll notice it when you put it together.",
     links: [],
@@ -228,7 +228,7 @@ const ITEMS = [
       "If anyone can measure the top (it's in pieces in the basement), I'll replace the estimate.",
     ],
     research: {
-      notes: "Laminate desks like this usually sell locally for $20–60 in good shape; the broken leg mount pulls it to the low end. $30 is fair, $20 a reasonable floor. Size: estimated against the 15\" MacBook Pro in the 2020 photo (about 13.9\" wide), so roughly 44\" ± 4\".",
+      notes: "Laminate desks like this usually sell locally for $20–60 in good shape; the broken leg mount pulls it to the low end. $30 is fair, $20 a reasonable floor. Size: estimated from the two laptops in the 2020 photo; about 46 × 22 inches, give or take 2.",
     },
   },
   {
@@ -268,7 +268,7 @@ const ITEMS = [
       { label: "Lovesac CitySac", url: "https://www.lovesac.com/products/citysac-insert" },
       { label: "Chinchilla Dense Phur swatch", url: "https://www.lovesac.com/products/mini-swatch-chinchilla-dense-phur" },
     ],
-    fb: { title: "Lovesac CitySac – Chinchilla Dense Phur Faux Fur (grey)", category: "Furniture", condition: "Used - Like New", brand: "Lovesac" },
+    fb: { title: "Lovesac CitySac – Chinchilla Dense Phur Faux Fur (grey)", category: "Furniture", condition: "Used - Good", brand: "Lovesac" },
     flags: [],
     research: {
       notes: "The CitySac insert lists at $400 (often $280 on sale) and covers run about $250–300, so roughly $650 new. Used CitySacs are rarely listed; a used CitySac cover alone asks about $210. $220 for the insert and a clean cover in great condition is a fair start; $175 is a reasonable floor.",
@@ -289,7 +289,7 @@ const ITEMS = [
     links: [
       { label: "Arhaus Snugg chair", url: "https://www.arhaus.com/products/snugg-faux-fur-chair" },
     ],
-    fb: { title: "Arhaus Snugg Faux Fur Lounge Chair + Ottoman (Chocolate)", category: "Furniture", condition: "Used - Like New", brand: "Arhaus" },
+    fb: { title: "Arhaus Snugg Faux Fur Lounge Chair + Ottoman (Chocolate)", category: "Furniture", condition: "Used - Good", brand: "Arhaus" },
     flags: [],
     research: {
       notes: "Arhaus currently has the chair alone on sale for $400 new (list $650). The matching ottoman is discontinued (it was $599, or $299 on sale). $300 for the pair in great condition is fair next to a $400 new chair; $250 is a reasonable floor.",
@@ -310,7 +310,7 @@ const ITEMS = [
     links: [
       { label: "DayBright on Amazon", url: "https://www.amazon.com/s?k=DayBright+light+therapy+lamp+full+size" },
     ],
-    fb: { title: "DayBright Light Therapy Lamp – 10,000 Lux, Full Size, Solid Wood Frame", category: "Household", condition: "Used - Like New", brand: "DayBright" },
+    fb: { title: "DayBright Light Therapy Lamp – 10,000 Lux, Full Size, Solid Wood Frame", category: "Household", condition: "Used - Good", brand: "DayBright" },
     flags: [],
     research: {
       notes: "The full-size DayBright lists at about $199 new. Light therapy lamps usually resell for a third to a half of new, so $70 is a fair start. It's a good one to list in December and January, when demand peaks.",
@@ -327,11 +327,11 @@ const ITEMS = [
     blurb: "Bright outdoor LED floodlight for a garage, driveway or yard. I wired a standard 3-prong plug onto it, so it plugs into an outlet. One light (I gave away the other half of the 2-pack).",
     specs: ["200 W, 18,000 lumens, 6500 K daylight white", "IP66 waterproof", "Adjustable mounting bracket"],
     included: ["Power cord with 3-prong plug"],
-    condition: "Works.",
+    condition: "Works, and in fine condition.",
     links: [
       { label: "Product listings (Amazon)", url: "https://www.amazon.com/s?k=Onforu+200W+LED+flood+light+18000LM" },
     ],
-    fb: { title: "Onforu 200W LED Flood Light – 18000 lm, Daylight White, Plug-In", category: "Tools", condition: "Used - Like New", brand: "Onforu" },
+    fb: { title: "Onforu 200W LED Flood Light – 18000 lm, Daylight White, Plug-In", category: "Tools", condition: "Used - Good", brand: "Onforu" },
     flags: [],
     research: {
       notes: "Generic 200 W LED floods sell new for roughly $30–50 each. A used one with a plug added is worth about $15–25, so $20 is about right.",
@@ -431,7 +431,7 @@ const ITEMS = [
       { label: "Olympus support page", url: "https://learnandsupport.getolympus.com/support/e-m10-mark-ii" },
       { label: "Review + photos (Imaging Resource)", url: "https://www.imaging-resource.com/cameras/olympus-e-m10-ii-review/" },
     ],
-    fb: { title: "Olympus OM-D E-M10 Mark II + 14-42mm EZ Pancake Lens (boxed)", category: "Electronics & computers", condition: "Used - Like New", brand: "Olympus" },
+    fb: { title: "Olympus OM-D E-M10 Mark II + 14-42mm EZ Pancake Lens (boxed)", category: "Electronics & computers", condition: "Used - Good", brand: "Olympus" },
     flags: [],
     research: {
       notes: "About $800 with this lens in 2015, now discontinued. MPB (a US used-camera dealer) sells the body for $334–409 plus this lens for $164–209. eBay sales of this kit run about $375–450, so $400 is mid-range.",
@@ -544,7 +544,7 @@ const ITEMS = [
     links: [
       { label: "Review + photos (ThinkComputers)", url: "https://thinkcomputers.org/cyborg-m-m-o-7-gaming-mouse-review/2/" },
     ],
-    fb: { title: "Cyborg / Mad Catz M.M.O. 7 Gaming Mouse (adjustable, 13 buttons)", category: "Electronics & computers", condition: "Used - Like New", brand: "Mad Catz" },
+    fb: { title: "Cyborg / Mad Catz M.M.O. 7 Gaming Mouse (adjustable, 13 buttons)", category: "Electronics & computers", condition: "Used - Good", brand: "Mad Catz" },
     flags: [],
     research: {
       notes: "$130 new in 2012, now discontinued (Mad Catz sells an M.M.O. 7+ now). There are few real comps and asking prices vary wildly, so $30 is an estimate.",
@@ -625,11 +625,11 @@ const ITEMS = [
     blurb: "White Xbox 360 wireless controller with Microsoft's wireless receiver for PC. Works with PC games and emulators.",
     specs: ["Wireless; runs on 2 AA batteries"],
     included: ["Xbox 360 wireless receiver for PC"],
-    condition: "Works. Some wear; it'll get a clean first.",
+    condition: "Very good shape, clean. Works.",
     links: [
       { label: "How to use one on a PC", url: "https://www.howtogeek.com/178881/ask-htg-how-can-i-hook-up-my-xbox-360-controllers-to-my-computer/" },
     ],
-    fb: { title: "Xbox 360 Wireless Controller (White) + PC Wireless Receiver", category: "Video games", condition: "Used - Fair", brand: "Microsoft" },
+    fb: { title: "Xbox 360 Wireless Controller (White) + PC Wireless Receiver", category: "Video games", condition: "Used - Good", brand: "Microsoft" },
     flags: [],
     research: {
       notes: "Loose wireless controllers go for about $13 and the PC receiver alone for about $10–15. $10 for both is a giveaway price, which matches your plan.",
