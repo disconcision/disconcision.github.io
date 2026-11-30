@@ -396,7 +396,9 @@ dialog.lb .next { right: 14px; top: calc(50% - 23px); }
         <summary><b>How to post an item</b> (about two minutes each)</summary>
         <ol>
           <li>Open <a href="https://www.facebook.com/marketplace/create/item" target="_blank" rel="noopener">Marketplace → Create listing → Item for sale</a> on your computer.</li>
-          <li>Photos: in the item's kit, <i>Copy folder path</i>. Click Add photos, press <kbd>⌘⇧G</kbd>, paste, <kbd>Return</kbd>, <kbd>⌘A</kbd>, <kbd>Return</kbd>.</li>
+          <li>${stuffDir
+            ? `Photos: in the item's kit, <i>Copy folder path</i>. Click Add photos, press <kbd>⌘⇧G</kbd>, paste, <kbd>Return</kbd>, <kbd>⌘A</kbd>, <kbd>Return</kbd>.`
+            : `Photos: click each <i>photo 1 · photo 2…</i> link in the item's kit to download it, then add those files.`}</li>
           <li>Copy and paste the Title and Price.</li>
           <li>Pick the Category and Condition the kit shows (and Brand if Facebook asks).</li>
           <li>Copy and paste the Description. Set the location to Ann Arbor and choose pickup.</li>
