@@ -17,6 +17,7 @@ const SITE = {
   flags: [],
 };
 
+// Not shown on the page, which lists everything by price (highest first).
 const SECTIONS = [
   { id: "computers", name: "TV, monitors & computers" },
   { id: "furniture", name: "Furniture & home" },
@@ -202,7 +203,7 @@ const ITEMS = [
     links: [],
     fb: { title: "Large Mid-Century Modern Executive Desk – Double Pedestal, 5 Drawers (~70\" wide)", category: "Furniture", condition: "Used - Fair" },
     flags: [
-      "If you or Thomas can measure it (width, depth, height), I'll replace the estimate.",
+      "If anyone can measure it (width, depth, height), I'll replace the estimate.",
       "Leave a Phillips screwdriver (a #2, a few dollars) in a drawer, so a buyer who forgets one isn't stuck.",
     ],
     research: {
@@ -224,7 +225,7 @@ const ITEMS = [
     links: [],
     fb: { title: "Wood-Look Desk with 3 Drawers and Hidden Cable Compartment", category: "Furniture", condition: "Used - Fair" },
     flags: [
-      "If you or Thomas can measure the top (it's in pieces in the basement), I'll replace the estimate.",
+      "If anyone can measure the top (it's in pieces in the basement), I'll replace the estimate.",
     ],
     research: {
       notes: "Laminate desks like this usually sell locally for $20–60 in good shape; the broken leg mount pulls it to the low end. $30 is fair, $20 a reasonable floor. Size: estimated against the 15\" MacBook Pro in the 2020 photo (about 13.9\" wide), so roughly 44\" ± 4\".",
@@ -346,7 +347,7 @@ const ITEMS = [
     name: "Complete home gym: rack, bench, bar & 255 lb of plates",
     price: 375, retail: "About $750 new for everything",
     photos: ["IMG_5107", "IMG_5112", "IMG_5110", "IMG_5113"],
-    blurb: "Everything in this section as one lot: Fitness Reality power cage, flat bench, 7 ft Olympic bar and 255 lb of cast-iron plates, for less than the pieces separately. The rack needs to come apart for pickup; I have tools you can use.",
+    blurb: "The whole home gym as one lot: Fitness Reality power cage, flat bench, 7 ft Olympic bar and 255 lb of cast-iron plates, for less than the pieces separately (each is also listed on its own). The rack needs to come apart for pickup; I have tools you can use.",
     specs: ["Rack footprint about 51\" × 47\", 84\" tall (allow a 7 ft+ ceiling)", "Rack rated 800 lb, bench 700 lb", "Four plate-storage horns"],
     included: ["Power rack", "Flat bench", "Olympic bar + collars", "255 lb of plates", "Floor mats, if you want them"],
     condition: "Surface rust and dust from a few years of outdoor storage. Structurally solid.",
