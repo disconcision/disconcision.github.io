@@ -56,7 +56,8 @@ section { padding-block: 32px 8px; display: grid; gap: 16px; }
 .gallery { display: grid; grid-template-columns: 2fr 1fr 1fr; grid-template-rows: 1fr 1fr; gap: 4px; aspect-ratio: 16 / 8; }
 .gallery button, .photo button { border: 0; padding: 0; background: var(--code); cursor: zoom-in; overflow: hidden; min-width: 0; min-height: 0; }
 .gallery button:first-child { grid-row: span 2; }
-.gallery img, .photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.photo img { width: 100%; height: 100%; object-fit: contain; display: block; }
 .adtext { display: grid; gap: 10px; padding-inline: clamp(16px, 4vw, 36px); max-width: 78ch; }
 .adtext .addr { color: var(--muted); }
 .adtext h2 { font-size: .85rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); font-stretch: 100%; margin-top: 12px; }
@@ -128,11 +129,11 @@ dialog::backdrop { background: rgba(10, 14, 12, .8); }
   <section id="ad" aria-label="The ad">
     <article class="ad">
       <div class="gallery">
-        <button data-i="0"><img src="photos/01-exterior.jpg" alt="Front of the house: salmon shingle siding, red stucco porch with columns, front lawn"></button>
-        <button data-i="1"><img src="photos/02-dining-room.jpg" alt="Dining room with a wood table, plants and the front door"></button>
-        <button data-i="2"><img src="photos/03-living-room.jpg" alt="Living room with hardwood floor, sofa and arches into the kitchen"></button>
-        <button data-i="4"><img src="photos/05-back-bedroom.jpg" alt="Back bedroom with queen bed, window and ceiling fan"></button>
-        <button data-i="6"><img src="photos/07-middle-bedroom.jpg" alt="Middle bedroom with a desk, shelves and rugs"></button>
+        <button data-i="0"><img src="photos/uncaptioned/01-exterior.jpg" alt="Front of the house: salmon shingle siding, red stucco porch with columns, front lawn"></button>
+        <button data-i="1"><img src="photos/uncaptioned/02-dining-room.jpg" alt="Dining room with a wood table, plants and the front door"></button>
+        <button data-i="2"><img src="photos/uncaptioned/03-living-room.jpg" alt="Living room with hardwood floor, sofa and arches into the kitchen"></button>
+        <button data-i="4"><img src="photos/uncaptioned/05-back-bedroom.jpg" alt="Back bedroom with queen bed, window and ceiling fan"></button>
+        <button data-i="6"><img src="photos/uncaptioned/07-middle-bedroom.jpg" alt="Middle bedroom with a desk, shelves and rugs"></button>
       </div>
       <div class="adtext" id="adtext">
         <h1 data-k="title">2 rooms for rent in a 3-bedroom house, available January 1 or sooner</h1>
@@ -173,7 +174,7 @@ dialog::backdrop { background: rgba(10, 14, 12, .8); }
         </ul>
 
         <h2 data-k="contact heading">To apply</h2>
-        <p data-k="contact">Message or email [shared address] with a bit about yourself, what you do, and when you'd like to move in. Video tours are available if you're not in Ann Arbor yet.</p>
+        <p data-k="contact">Send a message with a bit about yourself, what you do, and when you'd like to move in. Video tours are available if you're not in Ann Arbor yet.</p>
       </div>
       <div class="plans">
         <button data-i="13"><img src="photos/14-floor-plan-upstairs.jpg" alt="Upstairs floor plan with the two rooms for rent marked"></button>
@@ -228,7 +229,7 @@ Thomas</div>
 
   <section id="photos">
     <h2>Photos</h2>
-    <p class="muted">In posting order, already resized.</p>
+    <p class="muted">In posting order, numbered and captioned, already resized.</p>
     <div class="photos" id="photogrid"></div>
   </section>
   <footer></footer>
