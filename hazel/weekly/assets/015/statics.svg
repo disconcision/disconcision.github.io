@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180"><rect width="1000" height="180" fill="#f4eddc"/>
+<text x="8" y="27" fill="#294737" font-family="Rubik" font-size="21" text-anchor="start">BEFORE</text>
+<text x="8" y="110" fill="#294737" font-family="Rubik" font-size="21" text-anchor="start">AFTER</text>
+<polygon points="167,2 274.8,1 278.4,3 343,2 345,22.07 343,25.5 344,48 220.8,50 166,49" fill="#e8d5b0"/>
+<text x="255" y="34" fill="#294737" font-family="Rubik" font-size="24" text-anchor="middle">Probe</text>
+<path d="M348 25 L368 25" fill="none" stroke="#294737" stroke-width="3"/>
+<path d="M358 19 L368 25 L358 31" fill="none" stroke="#294737" stroke-width="3"/>
+<polygon points="372,2 479.8,1 483.4,3 548,2 550,22.07 548,25.5 549,48 425.8,50 371,49" fill="#e8d5b0"/>
+<text x="460" y="34" fill="#294737" font-family="Rubik" font-size="24" text-anchor="middle">Pass 2</text>
+<path d="M553 25 L573 25" fill="none" stroke="#294737" stroke-width="3"/>
+<path d="M563 19 L573 25 L563 31" fill="none" stroke="#294737" stroke-width="3"/>
+<polygon points="577,2 684.8,1 688.4,3 753,2 755,22.07 753,25.5 754,48 630.8,50 576,49" fill="#e8d5b0"/>
+<text x="665" y="34" fill="#294737" font-family="Rubik" font-size="24" text-anchor="middle">Pass 3</text>
+<path d="M758 25 L778 25" fill="none" stroke="#294737" stroke-width="3"/>
+<path d="M768 19 L778 25 L768 31" fill="none" stroke="#294737" stroke-width="3"/>
+<polygon points="782,2 889.8,1 893.4,3 958,2 960,22.07 958,25.5 959,48 835.8,50 781,49" fill="#e8d5b0"/>
+<text x="870" y="34" fill="#294737" font-family="Rubik" font-size="24" text-anchor="middle">Pass 4</text>
+<polygon points="167,83 399.85,82 407.55,84 548,83 550,103.07 548,106.5 549,129 284.35,131 166,130" fill="#dce3cd"/>
+<text x="357" y="115" fill="#294737" font-family="Rubik" font-size="24" text-anchor="middle">Reuse probe result</text>
+<path d="M555 106 L582 106" fill="none" stroke="#294737" stroke-width="3"/>
+<path d="M572 100 L582 106 L572 112" fill="none" stroke="#294737" stroke-width="3"/>
+<polygon points="592,83 815.7,82 823.1,84 958,83 960,103.07 958,106.5 959,129 704.7,131 591,130" fill="#dce3cd"/>
+<text x="775" y="115" fill="#294737" font-family="Rubik" font-size="24" text-anchor="middle">Repair recorded contexts</text>
+<text x="165" y="168" fill="#65705b" font-family="Rubik" font-size="22" text-anchor="start">No self-reference in the definition’s dependency record</text>
+</svg>

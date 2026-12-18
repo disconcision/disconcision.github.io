@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="225" viewBox="0 0 1000 225"><rect width="1000" height="225" fill="#f4eddc"/>
+<text x="0" y="25" fill="#294737" font-family="Rubik" font-size="21" text-anchor="start">1,000 SMALL DEFINITIONS · REPORTED MILLISECONDS</text>
+<text x="0" y="78" fill="#294737" font-family="Rubik" font-size="25" text-anchor="start">Baseline analysis</text>
+<polygon points="337,56 453.265306122449,55 457.1428571428571,57 526.8775510204082,56 528.8775510204082,67.9 526.8775510204082,70.0 527.8775510204082,83 395.1020408163265,85 336,84" fill="#b78a3b"/>
+<text x="866" y="79" fill="#b78a3b" font-family="Rubik" font-size="28" text-anchor="start">57</text>
+<text x="0" y="131" fill="#294737" font-family="Rubik" font-size="25" text-anchor="start">Adapton first analysis</text>
+<polygon points="337,109 640.0,108 650.0,110 833.0,109 835.0,120.9 833.0,123.0 834.0,136 490.0,138 336,137" fill="#294737"/>
+<text x="866" y="132" fill="#294737" font-family="Rubik" font-size="28" text-anchor="start">147</text>
+<text x="0" y="184" fill="#294737" font-family="Rubik" font-size="25" text-anchor="start">Adapton local edit</text>
+<polygon points="337,162 336.22,161 336.26,163 335,162 337,173.9 335,176.0 336,189 335.62,191 336,190" fill="#ad432c"/>
+<text x="866" y="185" fill="#ad432c" font-family="Rubik" font-size="28" text-anchor="start">0.4</text>
+<text x="0" y="220" fill="#65705b" font-family="Rubik" font-size="22" text-anchor="start">Baseline includes the proposed shared-tail repair (#3265).</text>
+</svg>

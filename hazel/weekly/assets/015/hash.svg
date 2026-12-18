@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190"><rect width="1000" height="190" fill="#f4eddc"/>
+<polygon points="2,12 378.2,11 390.6,13 618,12 620,32.5 618,36.0 619,59 192.2,61 1,60" fill="#dce3cd"/>
+<text x="15" y="43" fill="#294737" font-family="Liberation Mono" font-size="28" text-anchor="start">(Int, Bool, (Int, Bool))</text>
+<path d="M635 33 L690 33" fill="none" stroke="#ad432c" stroke-width="3"/>
+<path d="M680 27 L690 33 L680 39" fill="none" stroke="#ad432c" stroke-width="3"/>
+<text x="718" y="43" fill="#ad432c" font-family="Liberation Mono" font-size="29" text-anchor="start">(0, 0, 0)</text>
+<polygon points="2,84 378.2,83 390.6,85 618,84 620,104.5 618,108.0 619,131 192.2,133 1,132" fill="#dce3cd"/>
+<text x="15" y="115" fill="#294737" font-family="Liberation Mono" font-size="28" text-anchor="start">(Bool, Int, (Bool, Int))</text>
+<path d="M635 105 L690 105" fill="none" stroke="#ad432c" stroke-width="3"/>
+<path d="M680 99 L690 105 L680 111" fill="none" stroke="#ad432c" stroke-width="3"/>
+<text x="718" y="115" fill="#ad432c" font-family="Liberation Mono" font-size="29" text-anchor="start">(0, 0, 0)</text>
+<text x="12" y="178" fill="#65705b" font-family="Rubik" font-size="23" text-anchor="start">The final child hash cancels the accumulated parent hash.</text>
+</svg>

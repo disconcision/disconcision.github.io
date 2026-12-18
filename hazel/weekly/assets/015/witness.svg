@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180"><rect width="1000" height="180" fill="#f4eddc"/>
+<polygon points="2,1 610.0,0 630.0,2 998,1 1000,24.509999999999998 998,28.5 999,55 310.0,57 1,56" fill="#dce3cd"/>
+<text x="22" y="39" fill="#294737" font-family="Liberation Mono" font-size="30" text-anchor="start">exists (k : Int) -&gt; 2 * k == 6</text>
+<text x="22" y="94" fill="#ad432c" font-family="Liberation Mono" font-size="26" text-anchor="start">witness 3</text>
+<path d="M235 86 L310 86" fill="none" stroke="#ad432c" stroke-width="3"/>
+<path d="M300 80 L310 86 L300 92" fill="none" stroke="#ad432c" stroke-width="3"/>
+<text x="343" y="96" fill="#294737" font-family="Liberation Mono" font-size="30" text-anchor="start">2 * 3 == 6</text>
+<text x="22" y="165" fill="#65705b" font-family="Rubik" font-size="24" text-anchor="start">A wrong witness leaves the existential goal unproven.</text>
+</svg>
