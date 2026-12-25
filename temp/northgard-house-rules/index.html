@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northgard House Rules guide</title>
+<meta name="description" content="A short guide to House Rules, a Northgard mod for playing with friends: two new buttons, what changes on its own, and what has been tested.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Metamorphous&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2229);--ink:light-dark(#10282f,#e9f2f3);--soft:light-dark(#47616a,#a9c0c6);--panel:light-dark(#eaf2f3,#12323c);--line:light-dark(#c3d3d6,#2c515b);--sea:#0f4351;--snow:#f2f7f7;--red:light-dark(#b23320,#ff9c86)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(32px,5vw,64px);padding-inline:max(5vw,16px)}.band>*{max-width:1080px;margin-inline:auto}
+.tint{background:var(--panel)}
+h1,h2,h3{font-family:Metamorphous,Georgia,serif;font-weight:400;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(34px,6vw,52px);margin-block:0 14px}h2{font-size:clamp(25px,3.4vw,34px);margin-block:0 20px}h3{font-size:23px;margin:0 0 10px}
+p{margin:0 0 12px}p,li,dd{max-width:68ch}a{color:inherit}
+:focus-visible{outline:3px solid #e0573f;outline-offset:3px}
+.skip{position:absolute;left:-9999px}.skip:focus{left:16px;top:16px;background:#fff;color:#10282f;padding:10px 14px;z-index:1}
+.hero{background:var(--sea);color:var(--snow)}.hero p{font-size:21px}.hero .note{font-size:17px;margin-bottom:26px}
+.row{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:20px clamp(24px,4vw,48px);align-items:start}.row+.row{margin-top:clamp(32px,5vw,56px)}
+figure{margin:0}img{display:block;width:100%;height:auto;border-radius:6px}figcaption{font-size:16px;color:var(--soft);margin-top:8px}.hero figcaption{color:#c5d9de}
+ul,ol{padding-left:1.25em;margin:0 0 12px}li{margin-bottom:7px}
+dl{margin:0}dl>div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2.4fr);gap:2px 28px;border-top:1px solid var(--line);padding:13px 0}dt{font-weight:700}dd{margin:0}
+.seen,.not{display:block;font-size:16px;color:var(--soft)}.not{color:var(--red)}
+.status{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(20px,3vw,40px)}
+code{font-size:.88em;overflow-wrap:anywhere}
+footer{font-size:16px;color:var(--soft)}
+@media(max-width:760px){.row,.status,dl>div{grid-template-columns:minmax(0,1fr)}}
+</style></head><body>
+<a class="skip" href="#buttons">Skip to the guide</a>
+<header class="band hero"><h1>Northgard House Rules</h1>
+<p>A mod for playing Northgard with friends. It adds two buttons, saves you some clicking, and gives raids an answer.</p>
+<p class="note"><b>Not on the Steam Workshop yet.</b> So far it has only been played solo. Multiplayer is untested.</p>
+<figure><img src="shots/01-match.jpg" width="1800" height="885" alt="A Northgard match at the player’s Town Hall. At the top right, Signal fires has a Light button and Scout report has a Look button."><figcaption>A solo match with House Rules on. The mod’s two buttons are at the top right, with a close-up below.</figcaption></figure></header>
+<main>
+<section class="band" id="buttons"><h2>Two new buttons</h2>
+<div class="row"><div><h3>Light: signal fires</h3>
+<ul><li>Costs <b>40 Krowns</b>. Press it when the raid horn sounds.</li>
+<li>Guards every tile you own for <b>2 minutes</b>, or until it has hit <b>4 raiders</b>.</li>
+<li>Raiders sent by a player, computer or human, drop to <b>half health</b>. Raiders who belong to nobody die.<span class="seen">Checked with a separate solo test version, not in a real raid.</span></li>
+<li>Then it needs <b>4 minutes</b> before you can light it again.</li></ul>
+<p>Pressing it too early, or without enough Krowns, costs nothing and tells you why.</p></div>
+<figure><img src="shots/02-buttons.jpg" width="730" height="374" alt="Signal fires: stop up to 4 raiders on your tiles for 120s (40 Krowns), with a Light button. Scout report: what is lurking next to your territory, with a Look button." loading="lazy"><figcaption>Both buttons sit in the Objectives list, at the top right of the screen.</figcaption></figure></div>
+<div class="row"><div><h3>Look: scout report</h3>
+<ul><li>Free, and you can press it any time.</li>
+<li>Lists the foes on <b>explored tiles next to your land</b>, up to 6 tiles at once.</li>
+<li>Circles those tiles on the minimap. Click a message to move the camera there.</li></ul>
+<p>It counts wild foes such as wolves, not other players’ armies.</p></div>
+<figure><img src="shots/03-messages.jpg" width="860" height="360" alt="Two messages at the left of the screen. Signal fires lit: your coast is guarded. Scout report: no foes on the explored tiles next to you." loading="lazy"><figcaption>Each button answers at the left of the screen. Here, Light worked and Look found no foes.</figcaption></figure></div>
+</section>
+<section class="band tint"><h2>What happens on its own</h2>
+<dl>
+<div><dt>Builders start working</dt><dd>The villager who builds a workplace becomes its first worker.<span class="seen">Seen in solo play, at a Woodcutter’s Lodge.</span></dd></div>
+<div><dt>Builders keep going</dt><dd>If another building site is waiting on one of your tiles, the builder goes there first. The finished building stays empty, and you get a message about it.<span class="not">Walking to another tile hasn’t been seen in play yet.</span></dd></div>
+<div><dt>One more building per tile</dt><dd>For everyone, on every tile that allows buildings.<span class="seen">Seen in solo play.</span></dd></div>
+<div><dt>Which buildings staff themselves</dt><dd>Farms, woodcutter’s, hunter’s and fisherman’s lodges, healer’s and Mender’s huts, taverns, mines, carved stones, trading posts and marketplaces. Not Scout Camps or Forges.<span class="seen">Only the Woodcutter’s Lodge has been seen in play.</span></dd></div>
+<div><dt>Empty building message</dt><dd>Appears if a new workplace, Scout Camp or Forge has no workers after a few seconds.<span class="seen">Seen in solo play.</span></dd></div>
+<div><dt>Foe message</dt><dd>Tells you when a newly explored tile next to yours has foes on it. Once per tile.<span class="seen">Seen in solo play.</span></dd></div>
+<div><dt>Towers wound raiders</dt><dd>A Defense Tower does extra damage to one raider at a time on its own tile. Like the fires, that extra damage stops at half health for a player’s raiders. A tower can still burn down.<span class="seen">In a separate solo test version, the timings fit this. The game doesn’t show who dealt each hit, and it wasn’t a real raid.</span></dd></div>
+<div><dt>No Raven computer players</dt><dd>A computer player set to Raven becomes Bear, Boar or Wolf when the match starts. The lobby may still say Raven. Friends can still play Raven.<span class="seen">In solo play, the clan guide listed a Raven computer player as Boar.</span></dd></div>
+<div><dt>Stronger Boar</dt><dd>Population grows 40% faster, each extra tile adds 3 to max population instead of 2, and Menders heal 40% more.<span class="not">Not measured in play yet.</span></dd></div></dl></section>
+<section class="band"><div class="row"><div><h2>Who plays what</h2>
+<p>Open <b>Victory Conditions</b>, then <b>Mods</b>, for a one-line description of every player’s clan.</p><p><span class="seen">Seen in solo play.</span></p></div>
+<figure><img src="shots/04-clans.jpg" width="770" height="150" alt="Text on the Mods page. House Rules is on. Jerrik: Winter hardly slows them, and they fight better in it. Richard: Rich start, strong on Fame and happiness." loading="lazy"><figcaption>The clan lines in a solo match: Jerrik is the player, Richard is the computer.</figcaption></figure></div></section>
+<section class="band tint"><div class="row"><div><h2>How to play with it</h2>
+<ol><li><b>Everyone:</b> subscribe to House Rules on the Steam Workshop, once it’s there.</li>
+<li><b>Host:</b> pick HouseRules under <b>Add Mods</b> when you create the game.</li>
+<li><b>Host:</b> for more room, set <b>Map Size</b> to Huge. That’s a normal Northgard setting.</li></ol></div>
+<figure><picture><source media="(max-width:760px)" srcset="shots/05-add-mods-phone.jpg" width="715" height="235"><img src="shots/05-add-mods.jpg" width="1060" height="400" alt="HouseRules highlighted in the Add Mods window, above an OK button." loading="lazy"></picture><figcaption>Picking HouseRules in the Add Mods window.</figcaption></figure></div></section>
+<section class="band"><h2>What’s been tested</h2><div class="status">
+<div><h3>Seen in solo play</h3><ul><li>Both buttons, their messages, cost and cooldown</li><li>The extra building slot</li><li>A builder starting work</li><li>Foe and empty building messages</li><li>The clan guide</li></ul></div>
+<div><h3>Checked with a test version</h3><p>A separate solo version put four raiders straight onto a tile. The fires cut a computer player’s raiders to half health, and killed raiders who belong to nobody.</p><p>For towers, the timings fit the design. The game doesn’t show who dealt each hit, so that isn’t proof.</p><p>That version isn’t the one you play. Its raids had no boat, horn or looting.</p></div>
+<div><h3>Not tested yet</h3><ul><li>Any multiplayer match</li><li>A real raid from the sea</li><li>A friend playing Raven</li><li>Builders walking to the next site</li><li>Boar’s bonuses</li></ul></div></div></section>
+<section class="band tint"><h2>Built in, but switched off</h2><p>None of these have been tried in the game. The uploader can turn them on before uploading.</p><dl>
+<div><dt>Ring map</dt><dd>Nobody can settle the middle, so everyone grows around the rim.</dd></div>
+<div><dt>Empty borders</dt><dd>Tiles halfway between teams can’t be settled.</dd></div>
+<div><dt>Militia</dt><dd>A third button: 30 Food per raided tile for 3 fighters who stay a minute.</dd></div>
+<div><dt>Boar levy</dt><dd>Boar gets up to 3 free Warriors a year.</dd></div></dl></section>
+</main>
+<footer class="band"><p>House Rules is a fan-made mod, not made or endorsed by Northgard’s developers.</p></footer>
+</body></html>
