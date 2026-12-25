@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="190" viewBox="0 0 1000 190"><rect width="1000" height="190" fill="#f4eddc"/>
+<polygon points="2,2 253.7,0 262.3,2 427,1 430,42.300000000000004 428,93 129.0,94 1,92" fill="#dce3cd"/>
+<text x="18" y="31" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="20" text-anchor="start">SOURCE MODULE m</text>
+<text x="18" y="72" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="27" text-anchor="start">{ let h=1; let x=2 }</text>
+<path d="M445 46 L484 46" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M475 40 L484 46 L475 52" fill="none" stroke="#ad432c" stroke-width="2"/>
+<polygon points="502,2 792.05,0 801.95,2 992,1 995,42.300000000000004 993,93 648.5,94 501,92" fill="#e8d5b0"/>
+<text x="520" y="31" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="20" text-anchor="start">WRITE THE INTERFACE HERE</text>
+<text x="520" y="72" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="27" text-anchor="start">(m : { let x : Int })</text>
+<text x="18" y="146" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="start">m keeps h and x</text>
+<path d="M355 137 L430 137" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M421 131 L430 137 L421 143" fill="none" stroke="#ad432c" stroke-width="2"/>
+<text x="458" y="147" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="start">the resulting view exposes x</text>
+<text x="18" y="186" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">A bare m at a function argument does not silently drop h.</text>
+</svg>

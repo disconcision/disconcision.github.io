@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180"><rect width="1000" height="180" fill="#f4eddc"/>
+<polygon points="2,11 386.45,9 399.55,11 652,10 655,32.85 653,61 196.5,62 1,60" fill="#dce3cd"/>
+<text x="18" y="44" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="28" text-anchor="start">sub(b=_, a=5)(1)</text>
+<path d="M668 34 L727 34" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M718 28 L727 34 L718 40" fill="none" stroke="#ad432c" stroke-width="2"/>
+<text x="758" y="44" fill="#ad432c" font-family="Liberation Mono,Consolas,monospace" font-size="31" text-anchor="start">4</text>
+<polygon points="2,83 386.45,81 399.55,83 652,82 655,104.85 653,133 196.5,134 1,132" fill="#dce3cd"/>
+<text x="18" y="116" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="28" text-anchor="start">map([10, 20], sub(_, 3))</text>
+<path d="M668 106 L727 106" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M718 100 L727 106 L718 112" fill="none" stroke="#ad432c" stroke-width="2"/>
+<text x="758" y="116" fill="#ad432c" font-family="Liberation Mono,Consolas,monospace" font-size="31" text-anchor="start">[7, 17]</text>
+<text x="18" y="173" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">A remaining argument follows its underscore; labels still constrain it.</text>
+</svg>

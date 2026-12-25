@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="175" viewBox="0 0 1000 175"><rect width="1000" height="175" fill="#f4eddc"/>
+<polygon points="2,2 318.59999999999997,0 329.4,2 537,1 540,30.150000000000002 538,66 162.0,67 1,65" fill="#dce3cd"/>
+<text x="22" y="45" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="34" text-anchor="start">** P *** Q *****</text>
+<path d="M553 34 L626 34" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M617 28 L626 34 L617 40" fill="none" stroke="#ad432c" stroke-width="2"/>
+<text x="664" y="45" fill="#ad432c" font-family="Liberation Mono,Consolas,monospace" font-size="36" text-anchor="start">(2, 3, 5)</text>
+<text x="22" y="111" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="25" text-anchor="start">A string derivation</text>
+<text x="664" y="111" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="29" text-anchor="start">5 = 2 + 3</text>
+<text x="22" y="165" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">Q12 proves the forward and backward maps and their round trips.</text>
+</svg>

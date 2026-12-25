@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180"><rect width="1000" height="180" fill="#f4eddc"/>
+<text x="0" y="25" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="start">ELABORATED NODES ALLOCATED PER CARET MOVE</text>
+<text x="0" y="77" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="24" text-anchor="start">Before</text>
+<rect x="140" y="52" width="700" height="32" fill="#b78a3b"/>
+<text x="867" y="78" fill="#b78a3b" font-family="Rubik,Arial,sans-serif" font-size="29" text-anchor="start">4,002</text>
+<text x="0" y="132" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="24" text-anchor="start">After</text>
+<path d="M140 106 L140 139" fill="none" stroke="#294737" stroke-width="2"/>
+<text x="167" y="133" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="29" text-anchor="start">0</text>
+<text x="0" y="177" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">400-let program. Allocation count, not elapsed time.</text>
+</svg>

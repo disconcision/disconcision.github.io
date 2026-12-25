@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180"><rect width="1000" height="180" fill="#f4eddc"/>
+<polygon points="2,7 88.5,5 91.5,7 147,6 150,37.4 148,76 45.0,77 1,75" fill="#dce3cd"/>
+<text x="75" y="50" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="34" text-anchor="middle">n</text>
+<path d="M152 41 L176 41" fill="none" stroke="#294737" stroke-width="2"/>
+<path d="M167 35 L176 41 L167 47" fill="none" stroke="#294737" stroke-width="2"/>
+<polygon points="182,7 268.5,5 271.5,7 327,6 330,37.4 328,76 225.0,77 181,75" fill="#dce3cd"/>
+<text x="255" y="50" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="34" text-anchor="middle">2n</text>
+<path d="M332 41 L356 41" fill="none" stroke="#294737" stroke-width="2"/>
+<path d="M347 35 L356 41 L347 47" fill="none" stroke="#294737" stroke-width="2"/>
+<polygon points="362,7 448.5,5 451.5,7 507,6 510,37.4 508,76 405.0,77 361,75" fill="#dce3cd"/>
+<text x="435" y="50" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="34" text-anchor="middle">4n</text>
+<path d="M525 41 L588 41" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M579 35 L588 41 L579 47" fill="none" stroke="#ad432c" stroke-width="2"/>
+<polygon points="607,7 835.69,5 843.51,7 993,6 996,37.4 994,76 722.3,77 606,75" fill="#e8d5b0"/>
+<text x="800" y="35" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">Compare measured growth</text>
+<text x="800" y="63" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">with the allowed rate</text>
+<text x="0" y="123" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="24" text-anchor="start">Parsing · term construction · statics · syntax cache · evaluation · edit</text>
+<text x="0" y="171" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">Conceptual procedure. Work counts gate CI; timings stay advisory.</text>
+</svg>

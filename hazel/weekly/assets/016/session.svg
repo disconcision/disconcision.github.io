@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="185" viewBox="0 0 1000 185"><rect width="1000" height="185" fill="#f4eddc"/>
+<polygon points="2,2 187.61999999999998,0 193.98,2 315,1 318,40.5 316,89 95.39999999999999,90 1,88" fill="#dce3cd"/>
+<text x="159" y="35" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="28" text-anchor="middle">look</text>
+<text x="159" y="70" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">revision 7</text>
+<path d="M321 45 L336 45" fill="none" stroke="#294737" stroke-width="2"/>
+<path d="M327 39 L336 45 L327 51" fill="none" stroke="#294737" stroke-width="2"/>
+<polygon points="342,2 527.62,0 533.98,2 655,1 658,40.5 656,89 435.4,90 341,88" fill="#dce3cd"/>
+<text x="499" y="35" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="28" text-anchor="middle">step at 7</text>
+<text x="499" y="70" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">accepted: revision 8</text>
+<path d="M661 45 L676 45" fill="none" stroke="#294737" stroke-width="2"/>
+<path d="M667 39 L676 45 L667 51" fill="none" stroke="#294737" stroke-width="2"/>
+<polygon points="682,2 867.62,0 873.98,2 995,1 998,40.5 996,89 775.4,90 681,88" fill="#e8d5b0"/>
+<text x="839" y="35" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="28" text-anchor="middle">step at 7</text>
+<text x="839" y="70" fill="#ad432c" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">revision conflict</text>
+<text x="20" y="141" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="start">The refused edit leaves the program at revision 8.</text>
+<text x="20" y="180" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">An explicit next-revision mode is also available for replay.</text>
+</svg>
