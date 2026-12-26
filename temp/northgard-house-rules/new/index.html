@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>House Rules new features</title>
+<meta name="description" content="Real screenshots of the newest features in House Rules, a Northgard mod.">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;700&family=Metamorphous&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2229);--ink:light-dark(#10282f,#e9f2f3);--sea:#0f4351;--snow:#f2f7f7;--gold:#ffd35c}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+header,section{padding:clamp(28px,4vw,56px) max(5vw,16px)}
+header>*,section>*{max-width:1080px;margin-inline:auto}
+h1,h2{font-family:Metamorphous,Georgia,serif;font-weight:400;line-height:1.1;margin:0 0 10px}
+h1{font-size:clamp(32px,5vw,48px)}h2{font-size:26px}
+p{margin:0 0 10px;max-width:60ch}
+img{display:block;width:100%;height:auto;border-radius:6px}
+figure{margin:0}figcaption{font-size:16px;margin-top:6px}
+header,.sea{background:var(--sea);color:var(--snow)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.35fr);gap:clamp(20px,4vw,48px);align-items:center}
+.pair{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;align-items:start}
+.find{display:grid;grid-template-columns:minmax(0,2.05fr) minmax(0,1fr);gap:16px;align-items:start}
+.stackd{display:grid;gap:16px}
+@media(max-width:700px){.two,.find{grid-template-columns:minmax(0,1fr)}}
+b.k{background:var(--gold);color:#2b2000;border-radius:4px;padding:0 7px}
+ul{margin:0 auto;padding-left:1.1em}li{margin-bottom:8px;max-width:64ch}
+.small{max-width:380px}#zoom .pair{max-width:720px;margin-inline:0}a{color:inherit}
+</style></head><body>
+<header><div class="two"><div><p style="margin-bottom:18px"><a href="../">House Rules guide</a></p><h1>One button now, not a pile</h1>
+<p>Everything House Rules adds folds behind <b class="k">Menu</b>. It closes itself after 20 seconds.</p>
+<p>Signal fires only show up when an enemy is playing Raven.</p>
+<p>All pictures are real screenshots from a solo match.</p></div>
+<div class="pair"><figure><img src="shots/folded.jpg" width="608" height="732" alt="Objectives panel with a single House Rules row and a Menu button"><figcaption>Closed</figcaption></figure>
+<figure><img src="shots/open.jpg" width="608" height="732" alt="The menu open: Look, Change, List, Find and Zoom buttons"><figcaption>Open</figcaption></figure></div></div></header>
+
+<section><div class="two"><div><h2>Free villagers find work</h2>
+<p>Click <b class="k">Change</b> to send idle villagers to Food, Wood, Lore, Krowns or any open job. They walk to other tiles too.</p>
+<p>It starts on “stay free”, so it won’t grab people you’re saving for the army.</p></div>
+<div class="stackd"><img src="shots/queue.jpg" width="508" height="120" alt="Free villagers: any open job, Food first, above a Change button">
+<figure class="small"><img src="shots/filled.jpg" width="492" height="336" alt="Fish tile panel: 2 hunters, 2 fishermen and a loremaster, all jobs full"><figcaption>Nobody assigned the hunters, fishermen or loremaster by hand.</figcaption></figure></div></div></section>
+
+<section class="sea"><div class="two"><div><h2>See which buildings have room</h2>
+<p><b class="k">List</b> shows workplaces with a free spot. Click one to jump there.</p>
+<p>For every building, open Victory Conditions, then Mods.</p></div>
+<div class="stackd"><img src="shots/list.jpg" width="464" height="136" alt="Message: Fisherman's Hut 1/2, click to look">
+<img src="shots/workers.jpg" width="720" height="320" alt="Mods page listing Your workers: Hunter's Lodge 2/2, Fisherman's Hut 1/2, Woodcutter's Lodge 2/2, Lore stone 1/1"></div></div></section>
+
+<section><h2>Find the dwarves</h2>
+<p><b class="k">Find</b> circles every neutral faction you’ve explored. Click a message to go there.</p>
+<div class="find"><img src="shots/find.jpg" width="760" height="390" alt="Messages for Dwarves and Light elves beside the dwarf hall">
+<img src="shots/findmap.jpg" width="396" height="420" alt="Minimap with two blue circles on the western tiles"></div></section>
+
+<section class="sea" id="zoom"><div><h2>Zoom the minimap</h2>
+<p><b class="k">Zoom</b> fits it to your land and people. The camera stays in that area until you click Zoom again.</p>
+<div class="pair"><figure><img src="shots/zoomout.jpg" width="612" height="656" alt="Whole-map minimap with small territory"><figcaption>Whole map</figcaption></figure>
+<figure><img src="shots/zoomin.jpg" width="612" height="656" alt="Zoomed minimap with the territory about half again as large"><figcaption>Zoomed</figcaption></figure></div></div></section>
+
+<section><h2>Not tried in the real game yet</h2>
+<ul><li><b>Owl roots:</b> a message when one is spotted, plus a button that circles them. Owl couldn’t be picked in the test, so there’s no picture.</li>
+<li><b>Saving and reloading,</b> and signal fires showing up against a Raven player.</li><li><b>Multiplayer:</b> these new features have only run solo.</li></ul></section>
+</body></html>

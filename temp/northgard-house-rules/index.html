@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Northgard House Rules guide</title>
-<meta name="description" content="A short guide to House Rules, a Northgard mod for playing with friends: two new buttons, what changes on its own, and what has been tested.">
+<meta name="description" content="A short guide to House Rules, a Northgard mod for playing with friends: a menu of new buttons, what changes on its own, and what has been tested.">
 <meta name="robots" content="noindex">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Metamorphous&display=swap">
 <style>
@@ -28,31 +28,37 @@ footer{font-size:16px;color:var(--soft)}
 </style></head><body>
 <a class="skip" href="#buttons">Skip to the guide</a>
 <header class="band hero"><h1>Northgard House Rules</h1>
-<p>A mod for playing Northgard with friends. It adds two buttons, saves you some clicking, and gives raids an answer.</p>
-<p class="note"><b>Not on the Steam Workshop yet.</b> So far it has only been played solo. Multiplayer is untested.</p>
-<figure><img src="shots/01-match.jpg" width="1800" height="885" alt="A Northgard match at the player’s Town Hall. At the top right, Signal fires has a Light button and Scout report has a Look button."><figcaption>A solo match with House Rules on. The mod’s two buttons are at the top right, with a close-up below.</figcaption></figure></header>
+<p>A mod for playing Northgard with friends. It adds one Menu button, saves you some clicking, and gives raids an answer.</p>
+<p class="note"><b>New:</b> <a href="new/">see the latest features in pictures</a>, and <a href="minimap/">help pick a minimap</a>.</p>
+<figure><img src="shots/01-match.jpg" width="1384" height="692" alt="A Northgard match at the player’s Town Hall. At the top right, the House Rules menu is open, with Look, Change, List, Find and Zoom buttons."><figcaption>A solo match with the House Rules menu open at the top right. It folds away by itself after 20 seconds.</figcaption></figure></header>
 <main>
-<section class="band" id="buttons"><h2>Two new buttons</h2>
+<section class="band" id="buttons"><h2>One Menu button</h2>
+<p>Click <b>Menu</b> at the top right to open everything below. If you see Light and Look but no Menu, you have the older version.</p>
+<dl style="margin-bottom:clamp(32px,5vw,56px)"><div><dt>Free villagers</dt><dd><b>Change</b> sends idle villagers to Food, Wood, Lore, Krowns or any open job. It starts on “stay free”.</dd></div>
+<div><dt>Open jobs</dt><dd><b>List</b> shows workplaces with room, like “Fisherman’s Hut 1/2”.</dd></div>
+<div><dt>Neutral factions</dt><dd><b>Find</b> circles the ones you’ve explored on the minimap.</dd></div>
+<div><dt>Minimap</dt><dd><b>Zoom</b> fits it to your land and people. The camera stays there until you click Zoom again.</dd></div>
+<div><dt>Owl roots</dt><dd>With an enemy Owl in the match, a <b>Find</b> button circles roots you’ve spotted.<span class="not">Not seen in play yet.</span></dd></div></dl>
 <div class="row"><div><h3>Light: signal fires</h3>
-<ul><li>Costs <b>40 Krowns</b>. Press it when the raid horn sounds.</li>
+<ul><li>Only in the menu when an enemy is playing Raven.</li><li>Costs <b>40 Krowns</b>. Press it when the raid horn sounds.</li>
 <li>Guards every tile you own for <b>2 minutes</b>, or until it has hit <b>4 raiders</b>.</li>
 <li>Raiders sent by a player, computer or human, drop to <b>half health</b>. Raiders who belong to nobody die.<span class="seen">Checked with a separate solo test version, not in a real raid.</span></li>
 <li>Then it needs <b>4 minutes</b> before you can light it again.</li></ul>
 <p>Pressing it too early, or without enough Krowns, costs nothing and tells you why.</p></div>
-<figure><img src="shots/02-buttons.jpg" width="730" height="374" alt="Signal fires: stop up to 4 raiders on your tiles for 120s (40 Krowns), with a Light button. Scout report: what is lurking next to your territory, with a Look button." loading="lazy"><figcaption>Both buttons sit in the Objectives list, at the top right of the screen.</figcaption></figure></div>
+<figure><img src="shots/02-buttons.jpg" width="608" height="732" alt="The open menu: Foes next door with a Look button, Free villagers with Change, Open jobs with List, Neutral factions with Find, and Minimap with Zoom." loading="lazy" style="max-width:380px"><figcaption>The menu with no enemy Raven, so Light is hidden.</figcaption></figure></div>
 <div class="row"><div><h3>Look: scout report</h3>
 <ul><li>Free, and you can press it any time.</li>
 <li>Lists the foes on <b>explored tiles next to your land</b>, up to 6 tiles at once.</li>
 <li>Circles those tiles on the minimap. Click a message to move the camera there.</li></ul>
 <p>It counts wild foes such as wolves, not other players’ armies.</p></div>
-<figure><img src="shots/03-messages.jpg" width="860" height="360" alt="Two messages at the left of the screen. Signal fires lit: your coast is guarded. Scout report: no foes on the explored tiles next to you." loading="lazy"><figcaption>Each button answers at the left of the screen. Here, Light worked and Look found no foes.</figcaption></figure></div>
+<figure><img src="shots/03-messages.jpg" width="860" height="360" alt="Two messages at the left of the screen. Signal fires lit: your coast is guarded. Scout report: no foes on the explored tiles next to you." loading="lazy"><figcaption>Each button answers at the left of the screen. Here, Light worked and Look found no foes. From the older version.</figcaption></figure></div>
 </section>
 <section class="band tint"><h2>What happens on its own</h2>
 <dl>
 <div><dt>Builders start working</dt><dd>The villager who builds a workplace becomes its first worker.<span class="seen">Seen in solo play, at a Woodcutter’s Lodge.</span></dd></div>
-<div><dt>Builders keep going</dt><dd>If another building site is waiting on one of your tiles, the builder goes there first. The finished building stays empty, and you get a message about it.<span class="not">Walking to another tile hasn’t been seen in play yet.</span></dd></div>
+<div><dt>Builders keep going</dt><dd>If another building site is waiting on one of your tiles, the builder goes there first. The finished building stays empty, and you get a message about it.<span class="seen">Seen in solo play, on one tile. Walking to a site on another tile hasn’t been seen yet.</span></dd></div>
 <div><dt>One more building per tile</dt><dd>For everyone, on every tile that allows buildings.<span class="seen">Seen in solo play.</span></dd></div>
-<div><dt>Which buildings staff themselves</dt><dd>Farms, woodcutter’s, hunter’s and fisherman’s lodges, healer’s and Mender’s huts, taverns, mines, carved stones, trading posts and marketplaces. Not Scout Camps or Forges.<span class="seen">Only the Woodcutter’s Lodge has been seen in play.</span></dd></div>
+<div><dt>Which buildings staff themselves</dt><dd>Farms, woodcutter’s, hunter’s and fisherman’s lodges, healer’s and Mender’s huts, taverns, mines, carved stones, trading posts and marketplaces. Not Scout Camps or Forges.<span class="seen">The Woodcutter’s Lodge and Fisherman’s Hut have been seen in play.</span></dd></div>
 <div><dt>Empty building message</dt><dd>Appears if a new workplace, Scout Camp or Forge has no workers after a few seconds.<span class="seen">Seen in solo play.</span></dd></div>
 <div><dt>Foe message</dt><dd>Tells you when a newly explored tile next to yours has foes on it. Once per tile.<span class="seen">Seen in solo play.</span></dd></div>
 <div><dt>Towers wound raiders</dt><dd>A Defense Tower does extra damage to one raider at a time on its own tile. Like the fires, that extra damage stops at half health for a player’s raiders. A tower can still burn down.<span class="seen">In a separate solo test version, the timings fit this. The game doesn’t show who dealt each hit, and it wasn’t a real raid.</span></dd></div>
@@ -62,18 +68,18 @@ footer{font-size:16px;color:var(--soft)}
 <p>Open <b>Victory Conditions</b>, then <b>Mods</b>, for a one-line description of every player’s clan.</p><p><span class="seen">Seen in solo play.</span></p></div>
 <figure><img src="shots/04-clans.jpg" width="770" height="150" alt="Text on the Mods page. House Rules is on. Jerrik: Winter hardly slows them, and they fight better in it. Richard: Rich start, strong on Fame and happiness." loading="lazy"><figcaption>The clan lines in a solo match: Jerrik is the player, Richard is the computer.</figcaption></figure></div></section>
 <section class="band tint"><div class="row"><div><h2>How to play with it</h2>
-<ol><li><b>Everyone:</b> subscribe to House Rules on the Steam Workshop, once it’s there.</li>
+<ol><li><b>Everyone:</b> subscribe to House Rules on the Steam Workshop. Everyone needs the same version.</li>
 <li><b>Host:</b> pick HouseRules under <b>Add Mods</b> when you create the game.</li>
 <li><b>Host:</b> for more room, set <b>Map Size</b> to Huge. That’s a normal Northgard setting.</li></ol></div>
 <figure><picture><source media="(max-width:760px)" srcset="shots/05-add-mods-phone.jpg" width="715" height="235"><img src="shots/05-add-mods.jpg" width="1060" height="400" alt="HouseRules highlighted in the Add Mods window, above an OK button." loading="lazy"></picture><figcaption>Picking HouseRules in the Add Mods window.</figcaption></figure></div></section>
 <section class="band"><h2>What’s been tested</h2><div class="status">
-<div><h3>Seen in solo play</h3><ul><li>Both buttons, their messages, cost and cooldown</li><li>The extra building slot</li><li>A builder starting work</li><li>Foe and empty building messages</li><li>The clan guide</li></ul></div>
+<div><h3>Seen in solo play</h3><ul><li>The menu, free villagers, open jobs, neutral factions and minimap zoom</li><li>Light and Look, with their messages, cost and cooldown</li><li>The extra building slot</li><li>A builder starting work</li><li>Foe and empty building messages</li><li>The clan guide</li></ul></div>
 <div><h3>Checked with a test version</h3><p>A separate solo version put four raiders straight onto a tile. The fires cut a computer player’s raiders to half health, and killed raiders who belong to nobody.</p><p>For towers, the timings fit the design. The game doesn’t show who dealt each hit, so that isn’t proof.</p><p>That version isn’t the one you play. Its raids had no boat, horn or looting.</p></div>
-<div><h3>Not tested yet</h3><ul><li>Any multiplayer match</li><li>A real raid from the sea</li><li>A friend playing Raven</li><li>Builders walking to the next site</li><li>Boar’s bonuses</li></ul></div></div></section>
+<div><h3>Not tested yet</h3><ul><li>The new menu features in multiplayer. Three of us have played the older version together.</li><li>Owl roots, and saving and reloading with the new version</li><li>A real raid from the sea</li><li>A friend playing Raven</li><li>Builders walking to a site on another tile</li><li>Boar’s bonuses</li></ul></div></div></section>
 <section class="band tint"><h2>Built in, but switched off</h2><p>None of these have been tried in the game. The uploader can turn them on before uploading.</p><dl>
 <div><dt>Ring map</dt><dd>Nobody can settle the middle, so everyone grows around the rim.</dd></div>
 <div><dt>Empty borders</dt><dd>Tiles halfway between teams can’t be settled.</dd></div>
-<div><dt>Militia</dt><dd>A third button: 30 Food per raided tile for 3 fighters who stay a minute.</dd></div>
+<div><dt>Militia</dt><dd>One more button: 30 Food per raided tile for 3 fighters who stay a minute.</dd></div>
 <div><dt>Boar levy</dt><dd>Boar gets up to 3 free Warriors a year.</dd></div></dl></section>
 </main>
 <footer class="band"><p>House Rules is a fan-made mod, not made or endorsed by Northgard’s developers.</p></footer>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Northgard minimap ideas</title>
+<meta name="description" content="Six drawn versions of a Northgard minimap, to pick from.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400;500;700&family=Metamorphous&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b2229);--ink:light-dark(#10282f,#e9f2f3);--sea:#0f4351;--snow:#f2f7f7;--red:#c8442f}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.45 "Alegreya Sans",system-ui,sans-serif;overflow-x:clip}
+header,main{padding:clamp(20px,3vw,36px) max(4vw,16px)}
+header>*,main>*{max-width:1240px;margin-inline:auto}
+header{background:var(--sea);color:var(--snow);padding-bottom:18px}
+h1,h2{font-family:Metamorphous,Georgia,serif;font-weight:400;line-height:1.1;margin:0}
+h1{font-size:clamp(30px,4.6vw,44px);margin-bottom:8px}h2{font-size:21px}
+header p{margin-block:0;font-size:19px}
+#maps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:32px 28px}
+@media(max-width:900px){#maps{grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 18px}}
+@media(max-width:520px){#maps{grid-template-columns:minmax(0,1fr)}}
+figure{margin:0}svg{display:block;width:100%;background:#0a313c;border-radius:6px;margin-bottom:12px}
+figcaption p{margin:6px 0 0}
+b.tag{display:inline-block;margin-top:7px;padding:1px 9px;border-radius:4px;font-weight:700;font-size:15px;background:var(--sea);color:var(--snow)}
+b.mod{background:#ffd35c;color:#2b2000}b.no{background:var(--red);color:#fff}
+a{color:inherit}
+small{display:block;font-size:15px;margin-top:30px}
+</style></head><body>
+<header><p style="margin-bottom:18px"><a href="../">House Rules guide</a></p><h1>Which minimap do you want?</h1>
+<p>The same made-up map, six ways. Drawings, not screenshots.</p></header>
+<main><div id="maps"></div>
+<small>“In the new version” means built. Zoom and the neutral faction button worked in a real solo match. Owl roots only have offline tests.</small></main>
+<script>
+{
+const views=[
+ {n:'Everything on',tag:'Today',show:'food wood lore mine foe neutral home',t:'What the game shows by default.'},
+ {n:'Foes and neutrals only',tag:'Works today, no mod',show:'foe neutral',t:'The game has five icon filters by the minimap. Switch off all but Foes to find the dwarves.'},
+ {n:'Resources only',tag:'Works today, no mod',show:'food wood lore mine',t:'Same filters: keep Basic, Lore and Mine, and switch off Foes and Special.'},
+ {n:'My land',tag:'In the new version',c:'mod',show:'food wood lore mine foe neutral home',zoom:1,t:'Zoom fills the minimap with your land and people. The camera stays inside that area until you click Zoom again.'},
+ {n:'Find',tag:'In the new version',c:'mod',show:'foe neutral',find:1,t:'Circles Owl roots for a few seconds. A second button does the same for neutral factions. Shown with only Foes on.'},
+ {n:'Tiny coloured dots',tag:'Not possible in a mod',c:'no',show:'food wood lore mine foe neutral home',dots:1,t:'The game ignores mod changes to minimap icons.'}];
+const col={food:'#e2553d',wood:'#4f9a4a',lore:'#58b7e8',mine:'#f0b429',foe:'#1d1d1d',neutral:'#b46be0',home:'#fff'};
+let seed=11;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+const R=27,cols=9,rows=9,W=440,H=390,pt={},tiles=[];
+const jit=(x,y)=>{const k=Math.round(x/4)+','+Math.round(y/4);return pt[k]||(pt[k]=[x+(rnd()-.5)*13,y+(rnd()-.5)*13])};
+for(let r=0;r<rows;r++)for(let c=0;c<cols;c++){
+  const x=30+(c+(r%2)/2)*R*1.732,y=30+r*R*1.5,d=Math.hypot((x-W/2)/205,(y-H/2)/178);
+  if(d>1)continue;
+  const p=[];for(let i=0;i<6;i++){const a=Math.PI/180*(60*i-90);p.push(jit(x+R*Math.cos(a),y+R*Math.sin(a)))}
+  tiles.push({x,y,p,own:Math.hypot(x-130,y-255)<62?'#3d7fc4':Math.hypot(x-330,y-120)<60?'#c8584a':'',k:[]});
+}
+const near=(x,y)=>tiles.reduce((a,b)=>Math.hypot(a.x-x,a.y-y)<Math.hypot(b.x-x,b.y-y)?a:b);
+const home=near(130,255);home.k=['home'];near(330,120).k=['home'];
+const dwarf=near(225,75);dwarf.k=['neutral'];near(300,300).k=['neutral'];
+const roots=[near(215,205),near(150,170),near(245,265)];
+const pool=['food','wood','food','foe','mine','lore','wood','food','mine','foe'];let q=0;
+for(const t of tiles)if(!t.k.length)t.k=[pool[q++%10],pool[(q*3+1)%10]].slice(0,rnd()<.62?2:1).filter((a,i,l)=>l.indexOf(a)==i&&!(t.own&&a=='foe'));
+const icon={
+ food:'<path d="M0-5C-8-10-12 0-6 7c3 3 4 1 6 1s3 2 6-1C12 0 8-10 0-5Z" fill="#e2553d"/><path d="M0-5q0-5 4-6" stroke="#4b2a14" stroke-width="2" fill="none"/>',
+ wood:'<path d="M0-12 8 0H4l5 7H-9l5-7h-4Z" fill="#4f9a4a"/><path d="M-1.500 7h3v5h-3Z" fill="#6b4425"/>',
+ lore:'<path d="M-6 9V-5Q0-13 6-5V9Z" fill="#9fb0b8"/><path d="M0-5V5M0-2l4-3M0 2l4-3" stroke="#1b6f9e" stroke-width="2"/>',
+ mine:'<path d="M-10 7-5-5 1-8 9-1 10 7Z" fill="#8d8f96"/><circle cx="-2" cy="0" r="3" fill="#f0b429"/><circle cx="4" cy="3" r="2.500" fill="#f0b429"/>',
+ foe:'<path d="M-8-2a8 8 0 0 1 16 0q0 5-4 6v4h-8v-4q-4-1-4-6Z" fill="#f4f1e8" stroke="#23434a" stroke-width="1.500"/><circle cx="-3" cy="-1" r="2.300"/><circle cx="3" cy="-1" r="2.300"/>',
+ neutral:'<path d="M-9 0a9 9 0 0 1 18 0Z" fill="#8a93a0"/><path d="M-7 0h14L0 13Z" fill="#c46a2b"/><path d="M-1.500-9h3V3h-3Z" fill="#d9c06a"/>',
+ home:'<path d="M-11 0 0-11 11 0Z" fill="#7a3d1e"/><path d="M-8 0H8V8H-8Z" fill="#e8d3a4"/><path d="M-2 2h4v6h-4Z" fill="#4b2a14"/>'};
+document.getElementById('maps').innerHTML=views.map(v=>{
+  const on=v.show.split(' ');
+  const land=tiles.map(t=>`<path d="M${t.p.map(a=>a.map(n=>n.toFixed(1)).join(' ')).join('L')}Z" fill="${t.own||'#dfe9e6'}" fill-opacity="${t.own?.75:1}" stroke="#5d7f84" stroke-width="1.500"/>`).join('');
+  const marks=tiles.map(t=>{const k=t.k.filter(a=>on.includes(a));return k.map((a,i)=>{
+    const x=t.x+(k.length>1?(i?10:-10):0);
+    return v.dots?`<circle cx="${x*1+(k.length>1?(i?-4:4):0)}" cy="${t.y}" r="4" fill="${col[a]}" stroke="#23434a"/>`:`<g transform="translate(${x} ${t.y}) scale(.95)">${icon[a]}</g>`}).join('')}).join('');
+  const find=v.find?roots.map(t=>`<circle cx="${t.x}" cy="${t.y}" r="20" fill="none" stroke="#0d5c73" stroke-width="7"/><circle cx="${t.x}" cy="${t.y}" r="20" fill="none" stroke="#ffd35c" stroke-width="4"/>`).join(''):'';
+  return `<figure><svg viewBox="${v.zoom?'28 164 212 188':'0 0 440 390'}" role="img" aria-label="${v.n}: ${v.t}"><g><path d="M0 0H440V390H0Z" fill="#0a313c"/>${land}${marks}${find}</g></svg><figcaption><h2>${v.n}</h2><b class="tag ${v.c||''}">${v.tag}</b><p>${v.t}</p></figcaption></figure>`}).join('');
+}
+</script></body></html>
