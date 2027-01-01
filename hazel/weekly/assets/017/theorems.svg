@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="205" viewBox="0 0 1000 205"><rect width="1000" height="205" fill="#f4eddc"/>
+<polygon points="2,2 280.25,0 289.75,3 472,1 475,47.25 473,104 142.5,105 1,102" fill="#dce3cd"/>
+<text x="20" y="30" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">VALUE NAMESPACE</text>
+<text x="20" y="77" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="32" text-anchor="start">let t = 5</text>
+<polygon points="507,2 794.69,0 804.51,3 993,1 996,47.25 994,104 652.3,105 506,102" fill="#e8d5b0"/>
+<text x="525" y="30" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">FACT NAMESPACE</text>
+<text x="525" y="77" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="30" text-anchor="start">theorem t = t == 5</text>
+<text x="20" y="157" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="32" text-anchor="start">t + 1</text>
+<path d="M155 147 L225 147" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M216 141 L225 147 L216 153" fill="none" stroke="#ad432c" stroke-width="2"/>
+<text x="255" y="157" fill="#ad432c" font-family="Liberation Mono,Consolas,monospace" font-size="36" text-anchor="start">6</text>
+<text x="525" y="156" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="29" text-anchor="start">cite t in a proof</text>
+<text x="20" y="201" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">The spelling is shared. The bindings have different roles.</text>
+</svg>

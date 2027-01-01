@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="175" viewBox="0 0 1000 175"><rect width="1000" height="175" fill="#f4eddc"/>
+<polygon points="2,2 359.9,0 372.09999999999997,3 607,1 610,36.9 608,81 183.0,82 1,79" fill="#dce3cd"/>
+<text x="20" y="29" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="24" text-anchor="start">VIEW : Html(Msg)</text>
+<text x="20" y="65" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="30" text-anchor="start">Button([OnClick(Inc)], …)</text>
+<path d="M626 41 L691 41" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M682 35 L691 41 L682 47" fill="none" stroke="#ad432c" stroke-width="2"/>
+<polygon points="711,2 878.3299999999999,0 884.0699999999999,3 993,1 996,36.9 994,81 795.1,82 710,79" fill="#e8d5b0"/>
+<text x="730" y="29" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">MESSAGE</text>
+<text x="730" y="66" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="31" text-anchor="start">Inc : Msg</text>
+<text x="20" y="124" fill="#294737" font-family="Liberation Mono,Consolas,monospace" font-size="28" text-anchor="start">OnClick(3) does not fit Html(Msg).</text>
+<text x="20" y="168" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">The surrounding source declares type Msg = + Inc.</text>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="208" viewBox="0 0 1000 208"><rect width="1000" height="208" fill="#f4eddc"/>
+<text x="0" y="25" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">1,600 BINDINGS · TWO READERS · MEDIAN MS / STATICS CALL</text>
+<polygon points="2,49 587.64,47 607.56,50 993,48 996,115.85000000000001 994,199 298.8,200 1,197" fill="#dce3cd"/>
+<text x="20" y="80" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="24" text-anchor="start">Engine</text>
+<text x="595" y="80" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="24" text-anchor="middle">Initial</text>
+<text x="845" y="80" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="24" text-anchor="middle">Type repair</text>
+<path d="M20 92 L974 92" fill="none" stroke="#65705b" stroke-width="1"/>
+<text x="20" y="127" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="start">DefStatics</text>
+<text x="595" y="127" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="30" text-anchor="middle">180.20</text>
+<text x="845" y="127" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="30" text-anchor="middle">17.45</text>
+<text x="20" y="176" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="start">DefStatics + Adapton</text>
+<text x="595" y="176" fill="#ad432c" font-family="Rubik,Arial,sans-serif" font-size="30" text-anchor="middle">192.75</text>
+<text x="845" y="176" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="30" text-anchor="middle">13.10</text>
+</svg>

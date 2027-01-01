@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="180" viewBox="0 0 1000 180"><rect width="1000" height="180" fill="#f4eddc"/>
+<text x="0" y="25" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="start">EVALUATION · 500 SEQUENTIAL LETS · RELEASE NODE</text>
+<text x="0" y="77" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="25" text-anchor="start">Before</text>
+<rect x="142" y="52" width="700" height="32" fill="#b78a3b"/>
+<text x="868" y="78" fill="#b78a3b" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="start">452 ms</text>
+<text x="0" y="132" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="25" text-anchor="start">After</text>
+<rect x="142" y="107" width="17.035398230088497" height="32" fill="#294737"/>
+<text x="185" y="133" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="start">11 ms</text>
+<text x="0" y="177" fill="#65705b" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="start">Reported medians. Same linear scale; the rest of an edit is excluded.</text>
+</svg>

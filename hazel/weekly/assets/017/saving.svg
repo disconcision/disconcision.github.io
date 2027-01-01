@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="160" viewBox="0 0 1000 160"><rect width="1000" height="160" fill="#f4eddc"/>
+<polygon points="2,2 182.89999999999998,0 189.1,3 307,1 310,38.7 308,85 93.0,86 1,83" fill="#dce3cd"/>
+<text x="155" y="34" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="middle">EDIT</text>
+<text x="155" y="69" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">Current page</text>
+<path d="M314 43 L332 43" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M323 37 L332 43 L323 49" fill="none" stroke="#ad432c" stroke-width="2"/>
+<polygon points="340,2 520.9,0 527.1,3 645,1 648,38.7 646,85 431.0,86 339,83" fill="#e8d5b0"/>
+<text x="493" y="34" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="middle">SAVE</text>
+<text x="493" y="69" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">The page being left</text>
+<path d="M652 43 L670 43" fill="none" stroke="#ad432c" stroke-width="2"/>
+<path d="M661 37 L670 43 L661 49" fill="none" stroke="#ad432c" stroke-width="2"/>
+<polygon points="678,2 858.9,0 865.1,3 983,1 986,38.7 984,85 769.0,86 677,83" fill="#dce3cd"/>
+<text x="831" y="34" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="27" text-anchor="middle">SWITCH</text>
+<text x="831" y="69" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">Next page</text>
+<text x="15" y="139" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="25" text-anchor="start">Export first saves the whole page. It does not wait for the quiet timer.</text>
+</svg>

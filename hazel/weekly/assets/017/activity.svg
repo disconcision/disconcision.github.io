@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="260" viewBox="0 0 1000 260"><rect width="1000" height="260" fill="#f4eddc"/>
+<text x="0" y="24" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">DISTINCT COMMIT OBJECTS IN CUTOFF DEV</text>
+<rect x="40" y="136.29347826086956" width="76" height="47.70652173913043" fill="#294737"/>
+<rect x="40" y="135.57065217391303" width="76" height="0.7228260869565217" fill="#ad432c"/>
+<rect x="40" y="126.53532608695652" width="76" height="9.035326086956522" fill="#b78a3b"/>
+<text x="78" y="116.53532608695653" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">477</text>
+<text x="78" y="216" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="middle">25</text>
+<rect x="180" y="140.99184782608697" width="76" height="43.00815217391304" fill="#294737"/>
+<rect x="180" y="108.10326086956523" width="76" height="32.888586956521735" fill="#ad432c"/>
+<rect x="180" y="105.5733695652174" width="76" height="2.529891304347826" fill="#202c26"/>
+<rect x="180" y="90.99637681159422" width="76" height="14.576992753623188" fill="#b78a3b"/>
+<text x="218" y="80.9963768115942" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">772</text>
+<text x="218" y="216" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="middle">26</text>
+<rect x="320" y="137.13677536231884" width="76" height="46.86322463768116" fill="#294737"/>
+<rect x="320" y="64.97463768115942" width="76" height="72.16213768115942" fill="#ad432c"/>
+<rect x="320" y="63.288043478260875" width="76" height="1.6865942028985506" fill="#202c26"/>
+<rect x="320" y="51.00000000000001" width="76" height="12.28804347826087" fill="#b78a3b"/>
+<text x="358" y="41.0" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">1104</text>
+<text x="358" y="216" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="middle">27</text>
+<rect x="460" y="156.7735507246377" width="76" height="27.226449275362317" fill="#294737"/>
+<rect x="460" y="150.5090579710145" width="76" height="6.2644927536231885" fill="#ad432c"/>
+<rect x="460" y="110.75362318840581" width="76" height="39.755434782608695" fill="#b78a3b"/>
+<text x="498" y="100.7536231884058" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">608</text>
+<text x="498" y="216" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="middle">28</text>
+<rect x="600" y="167.375" width="76" height="16.625" fill="#294737"/>
+<rect x="600" y="161.83333333333334" width="76" height="5.541666666666666" fill="#ad432c"/>
+<rect x="600" y="137.98007246376812" width="76" height="23.853260869565215" fill="#b78a3b"/>
+<text x="638" y="127.98007246376812" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">382</text>
+<text x="638" y="216" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="middle">29</text>
+<rect x="740" y="181.83152173913044" width="76" height="2.168478260869565" fill="#294737"/>
+<rect x="740" y="176.04891304347825" width="76" height="5.782608695652174" fill="#ad432c"/>
+<rect x="740" y="175.9284420289855" width="76" height="0.12047101449275362" fill="#202c26"/>
+<rect x="740" y="174.1213768115942" width="76" height="1.8070652173913042" fill="#b78a3b"/>
+<text x="778" y="164.1213768115942" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">82</text>
+<text x="778" y="216" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="middle">30</text>
+<rect x="880" y="182.31340579710144" width="76" height="1.6865942028985506" fill="#294737"/>
+<rect x="880" y="178.2173913043478" width="76" height="4.096014492753623" fill="#ad432c"/>
+<rect x="880" y="173.8804347826087" width="76" height="4.33695652173913" fill="#b78a3b"/>
+<text x="918" y="163.8804347826087" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="23" text-anchor="middle">84</text>
+<text x="918" y="216" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="22" text-anchor="middle">31</text>
+<path d="M12 185 L987 185" fill="none" stroke="#65705b" stroke-width="1"/>
+<rect x="0" y="239" width="16" height="16" fill="#294737"/>
+<text x="24" y="253" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">Claude only</text>
+<rect x="250" y="239" width="16" height="16" fill="#ad432c"/>
+<text x="274" y="253" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">OpenAI only</text>
+<rect x="500" y="239" width="16" height="16" fill="#202c26"/>
+<text x="524" y="253" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">Both</text>
+<rect x="750" y="239" width="16" height="16" fill="#b78a3b"/>
+<text x="774" y="253" fill="#294737" font-family="Rubik,Arial,sans-serif" font-size="21" text-anchor="start">Neither declared</text>
+</svg>
